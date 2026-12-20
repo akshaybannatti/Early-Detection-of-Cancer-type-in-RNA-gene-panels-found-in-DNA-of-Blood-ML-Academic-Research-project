@@ -12,3 +12,4 @@
 !/results_extra/
 **/__pycache__/
 .DS_Store
+!/LICENSE
