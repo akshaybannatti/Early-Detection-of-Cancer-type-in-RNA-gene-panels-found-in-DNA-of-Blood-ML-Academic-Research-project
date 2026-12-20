@@ -1,0 +1,13 @@
+panel,step,accuracy_mean,accuracy_sd,n_test
+"L1, 50 genes",29-group model,0.6564,0.0172,642
+"L1, 50 genes",11-group model,0.833,0.0127,642
+"L1, 50 genes",+ rescaling to CPTAC statistics,0.9221,0.009,642
+"L1, 50 genes",+ 20 labeled patients per class,0.9592,0.0043,642
+"L1, 100 genes",29-group model,0.6265,0.0127,642
+"L1, 100 genes",11-group model,0.8847,0.0065,642
+"L1, 100 genes",+ rescaling to CPTAC statistics,0.9274,0.0067,642
+"L1, 100 genes",+ 20 labeled patients per class,0.9614,0.008,642
+"L1 (ss25), 100 genes",29-group model,0.7324,0.0104,642
+"L1 (ss25), 100 genes",11-group model,0.8829,0.0076,642
+"L1 (ss25), 100 genes",+ rescaling to CPTAC statistics,0.9227,0.0042,642
+"L1 (ss25), 100 genes",+ 20 labeled patients per class,0.9632,0.0052,642

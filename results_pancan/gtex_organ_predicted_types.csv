@@ -1,0 +1,310 @@
+selector,k,organ,predicted_cancer,fraction
+anova,20,bladder,Lung Adenocarcinoma,0.4666666666666667
+anova,20,bladder,Sarcoma,0.26666666666666666
+anova,20,bladder,Pancreatic Adenocarcinoma,0.1111111111111111
+anova,20,bladder,Bladder Urothelial Carcinoma,0.08888888888888889
+anova,20,bladder,Stomach Adenocarcinoma,0.044444444444444446
+anova,20,breast,Lung Adenocarcinoma,0.3452513966480447
+anova,20,breast,Sarcoma,0.25921787709497207
+anova,20,breast,Breast Invasive Carcinoma,0.19888268156424582
+anova,20,breast,Pheochromocytoma & Paraganglioma,0.05139664804469274
+anova,20,breast,Uterine Carcinosarcoma,0.02905027932960894
+anova,20,colon,Sarcoma,0.5006493506493507
+anova,20,colon,Stomach Adenocarcinoma,0.37857142857142856
+anova,20,colon,Lung Adenocarcinoma,0.02142857142857143
+anova,20,colon,Pancreatic Adenocarcinoma,0.02077922077922078
+anova,20,colon,Pheochromocytoma & Paraganglioma,0.016883116883116882
+anova,20,esophagus,Sarcoma,0.4830534351145038
+anova,20,esophagus,Head & Neck Squamous Cell Carcinoma,0.2638167938931298
+anova,20,esophagus,Esophageal Carcinoma,0.07633587786259542
+anova,20,esophagus,Lung Adenocarcinoma,0.055877862595419846
+anova,20,esophagus,Stomach Adenocarcinoma,0.02900763358778626
+anova,20,kidney,Kidney Clear Cell Carcinoma,0.8642857142857143
+anova,20,kidney,Kidney Papillary Cell Carcinoma,0.06428571428571428
+anova,20,kidney,Sarcoma,0.03571428571428571
+anova,20,kidney,Pheochromocytoma & Paraganglioma,0.03571428571428571
+anova,20,liver,Liver Hepatocellular Carcinoma,0.9836363636363636
+anova,20,liver,Kidney Clear Cell Carcinoma,0.014545454545454545
+anova,20,liver,Cholangiocarcinoma,0.0018181818181818182
+anova,20,lung,Lung Adenocarcinoma,0.7951388888888888
+anova,20,lung,Breast Invasive Carcinoma,0.10972222222222222
+anova,20,lung,Kidney Chromophobe,0.03611111111111111
+anova,20,lung,Thymoma,0.02013888888888889
+anova,20,lung,Kidney Clear Cell Carcinoma,0.009027777777777777
+anova,20,prostate,Prostate Adenocarcinoma,0.542
+anova,20,prostate,Breast Invasive Carcinoma,0.206
+anova,20,prostate,Lung Adenocarcinoma,0.086
+anova,20,prostate,Lung Squamous Cell Carcinoma,0.058
+anova,20,prostate,Sarcoma,0.034
+anova,20,stomach,Lung Squamous Cell Carcinoma,0.2754285714285714
+anova,20,stomach,Sarcoma,0.2102857142857143
+anova,20,stomach,Testicular Germ Cell Tumor,0.09828571428571428
+anova,20,stomach,Cervical & Endocervical Cancer,0.08342857142857144
+anova,20,stomach,Lung Adenocarcinoma,0.07885714285714286
+anova,20,thyroid,Thyroid Carcinoma,0.5362007168458781
+anova,20,thyroid,Prostate Adenocarcinoma,0.23010752688172043
+anova,20,thyroid,Breast Invasive Carcinoma,0.13476702508960572
+anova,20,thyroid,Kidney Chromophobe,0.07096774193548387
+anova,20,thyroid,Lung Adenocarcinoma,0.02007168458781362
+anova,20,uterus,Sarcoma,0.8076923076923077
+anova,20,uterus,Pheochromocytoma & Paraganglioma,0.05897435897435897
+anova,20,uterus,Kidney Clear Cell Carcinoma,0.05128205128205128
+anova,20,uterus,Uterine Carcinosarcoma,0.015384615384615385
+anova,20,uterus,Lung Squamous Cell Carcinoma,0.01282051282051282
+anova,50,bladder,Bladder Urothelial Carcinoma,0.6666666666666666
+anova,50,bladder,Sarcoma,0.2222222222222222
+anova,50,bladder,Ovarian Serous Cystadenocarcinoma,0.08888888888888889
+anova,50,bladder,Lung Squamous Cell Carcinoma,0.022222222222222223
+anova,50,breast,Breast Invasive Carcinoma,0.39329608938547483
+anova,50,breast,Sarcoma,0.2994413407821229
+anova,50,breast,Ovarian Serous Cystadenocarcinoma,0.09273743016759776
+anova,50,breast,Lung Adenocarcinoma,0.041340782122905026
+anova,50,breast,Cervical & Endocervical Cancer,0.03687150837988827
+anova,50,colon,Sarcoma,0.4766233766233766
+anova,50,colon,Colon Adenocarcinoma,0.3103896103896104
+anova,50,colon,Pancreatic Adenocarcinoma,0.10194805194805195
+anova,50,colon,Pheochromocytoma & Paraganglioma,0.03116883116883117
+anova,50,colon,Stomach Adenocarcinoma,0.01753246753246753
+anova,50,esophagus,Sarcoma,0.47114503816793896
+anova,50,esophagus,Head & Neck Squamous Cell Carcinoma,0.3465648854961832
+anova,50,esophagus,Esophageal Carcinoma,0.036946564885496185
+anova,50,esophagus,Cervical & Endocervical Cancer,0.03297709923664122
+anova,50,esophagus,Pheochromocytoma & Paraganglioma,0.026870229007633587
+anova,50,kidney,Kidney Clear Cell Carcinoma,0.5428571428571428
+anova,50,kidney,Kidney Papillary Cell Carcinoma,0.36428571428571427
+anova,50,kidney,Sarcoma,0.07857142857142857
+anova,50,kidney,Skin Cutaneous Melanoma,0.007142857142857143
+anova,50,kidney,Kidney Chromophobe,0.007142857142857143
+anova,50,liver,Liver Hepatocellular Carcinoma,0.990909090909091
+anova,50,liver,Cholangiocarcinoma,0.00909090909090909
+anova,50,lung,Lung Adenocarcinoma,0.9090277777777778
+anova,50,lung,Thymoma,0.02361111111111111
+anova,50,lung,Ovarian Serous Cystadenocarcinoma,0.020833333333333332
+anova,50,lung,Sarcoma,0.013194444444444444
+anova,50,lung,Breast Invasive Carcinoma,0.009027777777777777
+anova,50,prostate,Prostate Adenocarcinoma,0.834
+anova,50,prostate,Bladder Urothelial Carcinoma,0.1
+anova,50,prostate,Sarcoma,0.036
+anova,50,prostate,Thymoma,0.018
+anova,50,prostate,Diffuse Large B-Cell Lymphoma,0.008
+anova,50,stomach,Cervical & Endocervical Cancer,0.31314285714285717
+anova,50,stomach,Sarcoma,0.22285714285714286
+anova,50,stomach,Lung Adenocarcinoma,0.16914285714285715
+anova,50,stomach,Thymoma,0.08228571428571428
+anova,50,stomach,Stomach Adenocarcinoma,0.08
+anova,50,thyroid,Thyroid Carcinoma,0.989247311827957
+anova,50,thyroid,Sarcoma,0.0064516129032258064
+anova,50,thyroid,Thymoma,0.0014336917562724014
+anova,50,thyroid,Uterine Corpus Endometrioid Carcinoma,0.0014336917562724014
+anova,50,thyroid,Breast Invasive Carcinoma,0.0007168458781362007
+anova,50,uterus,Sarcoma,0.8384615384615385
+anova,50,uterus,Thymoma,0.07692307692307693
+anova,50,uterus,Adrenocortical Cancer,0.02564102564102564
+anova,50,uterus,Uterine Corpus Endometrioid Carcinoma,0.015384615384615385
+anova,50,uterus,Diffuse Large B-Cell Lymphoma,0.015384615384615385
+anova,100,bladder,Esophageal Carcinoma,0.3333333333333333
+anova,100,bladder,Breast Invasive Carcinoma,0.2222222222222222
+anova,100,bladder,Stomach Adenocarcinoma,0.13333333333333333
+anova,100,bladder,Bladder Urothelial Carcinoma,0.1111111111111111
+anova,100,bladder,Ovarian Serous Cystadenocarcinoma,0.1111111111111111
+anova,100,breast,Breast Invasive Carcinoma,0.6692737430167598
+anova,100,breast,Kidney Clear Cell Carcinoma,0.1463687150837989
+anova,100,breast,Sarcoma,0.06368715083798883
+anova,100,breast,Stomach Adenocarcinoma,0.04022346368715084
+anova,100,breast,Ovarian Serous Cystadenocarcinoma,0.04022346368715084
+anova,100,colon,Stomach Adenocarcinoma,0.3357142857142857
+anova,100,colon,Kidney Clear Cell Carcinoma,0.13896103896103895
+anova,100,colon,Glioblastoma Multiforme,0.1266233766233766
+anova,100,colon,Sarcoma,0.11883116883116883
+anova,100,colon,Rectum Adenocarcinoma,0.07792207792207792
+anova,100,esophagus,Esophageal Carcinoma,0.16244274809160306
+anova,100,esophagus,Kidney Clear Cell Carcinoma,0.14290076335877863
+anova,100,esophagus,Glioblastoma Multiforme,0.13984732824427482
+anova,100,esophagus,Sarcoma,0.13282442748091602
+anova,100,esophagus,Breast Invasive Carcinoma,0.1251908396946565
+anova,100,kidney,Kidney Clear Cell Carcinoma,0.8857142857142857
+anova,100,kidney,Ovarian Serous Cystadenocarcinoma,0.05714285714285714
+anova,100,kidney,Glioblastoma Multiforme,0.02142857142857143
+anova,100,kidney,Kidney Papillary Cell Carcinoma,0.014285714285714285
+anova,100,kidney,Diffuse Large B-Cell Lymphoma,0.007142857142857143
+anova,100,liver,Liver Hepatocellular Carcinoma,0.9436363636363636
+anova,100,liver,Kidney Clear Cell Carcinoma,0.04727272727272727
+anova,100,liver,Cholangiocarcinoma,0.00909090909090909
+anova,100,lung,Ovarian Serous Cystadenocarcinoma,0.2
+anova,100,lung,Lung Adenocarcinoma,0.18958333333333333
+anova,100,lung,Glioblastoma Multiforme,0.16041666666666668
+anova,100,lung,Breast Invasive Carcinoma,0.09930555555555555
+anova,100,lung,Stomach Adenocarcinoma,0.09861111111111111
+anova,100,prostate,Prostate Adenocarcinoma,0.626
+anova,100,prostate,Esophageal Carcinoma,0.12
+anova,100,prostate,Ovarian Serous Cystadenocarcinoma,0.074
+anova,100,prostate,Breast Invasive Carcinoma,0.07
+anova,100,prostate,Stomach Adenocarcinoma,0.042
+anova,100,stomach,Stomach Adenocarcinoma,0.5062857142857143
+anova,100,stomach,Kidney Clear Cell Carcinoma,0.09142857142857143
+anova,100,stomach,Breast Invasive Carcinoma,0.08685714285714285
+anova,100,stomach,Sarcoma,0.06971428571428571
+anova,100,stomach,Glioblastoma Multiforme,0.05714285714285714
+anova,100,thyroid,Thyroid Carcinoma,0.9541218637992831
+anova,100,thyroid,Ovarian Serous Cystadenocarcinoma,0.04014336917562724
+anova,100,thyroid,Breast Invasive Carcinoma,0.005017921146953405
+anova,100,thyroid,Sarcoma,0.0007168458781362007
+anova,100,uterus,Sarcoma,0.3128205128205128
+anova,100,uterus,Glioblastoma Multiforme,0.2076923076923077
+anova,100,uterus,Kidney Clear Cell Carcinoma,0.19230769230769232
+anova,100,uterus,Ovarian Serous Cystadenocarcinoma,0.1358974358974359
+anova,100,uterus,Breast Invasive Carcinoma,0.05897435897435897
+l1,20,bladder,Bladder Urothelial Carcinoma,0.5333333333333333
+l1,20,bladder,Stomach Adenocarcinoma,0.3333333333333333
+l1,20,bladder,Prostate Adenocarcinoma,0.08888888888888889
+l1,20,bladder,Sarcoma,0.044444444444444446
+l1,20,breast,Breast Invasive Carcinoma,0.5508379888268157
+l1,20,breast,Kidney Clear Cell Carcinoma,0.15865921787709497
+l1,20,breast,Sarcoma,0.10726256983240223
+l1,20,breast,Glioblastoma Multiforme,0.05698324022346369
+l1,20,breast,Lung Squamous Cell Carcinoma,0.048044692737430165
+l1,20,colon,Stomach Adenocarcinoma,0.5201298701298701
+l1,20,colon,Colon Adenocarcinoma,0.17662337662337663
+l1,20,colon,Sarcoma,0.11363636363636363
+l1,20,colon,Rectum Adenocarcinoma,0.07402597402597402
+l1,20,colon,Prostate Adenocarcinoma,0.05974025974025974
+l1,20,esophagus,Lung Squamous Cell Carcinoma,0.2815267175572519
+l1,20,esophagus,Stomach Adenocarcinoma,0.2546564885496183
+l1,20,esophagus,Sarcoma,0.09557251908396946
+l1,20,esophagus,Lung Adenocarcinoma,0.07572519083969466
+l1,20,esophagus,Prostate Adenocarcinoma,0.06290076335877863
+l1,20,kidney,Kidney Clear Cell Carcinoma,0.6642857142857143
+l1,20,kidney,Kidney Papillary Cell Carcinoma,0.2857142857142857
+l1,20,kidney,Uveal Melanoma,0.02857142857142857
+l1,20,kidney,Glioblastoma Multiforme,0.014285714285714285
+l1,20,kidney,Prostate Adenocarcinoma,0.007142857142857143
+l1,20,liver,Liver Hepatocellular Carcinoma,0.84
+l1,20,liver,Kidney Clear Cell Carcinoma,0.14909090909090908
+l1,20,liver,Cholangiocarcinoma,0.01090909090909091
+l1,20,lung,Lung Squamous Cell Carcinoma,0.48125
+l1,20,lung,Lung Adenocarcinoma,0.3645833333333333
+l1,20,lung,Stomach Adenocarcinoma,0.09444444444444444
+l1,20,lung,Testicular Germ Cell Tumor,0.030555555555555555
+l1,20,lung,Kidney Clear Cell Carcinoma,0.011111111111111112
+l1,20,prostate,Prostate Adenocarcinoma,0.428
+l1,20,prostate,Bladder Urothelial Carcinoma,0.242
+l1,20,prostate,Stomach Adenocarcinoma,0.218
+l1,20,prostate,Lung Squamous Cell Carcinoma,0.038
+l1,20,prostate,Kidney Clear Cell Carcinoma,0.034
+l1,20,stomach,Stomach Adenocarcinoma,0.448
+l1,20,stomach,Testicular Germ Cell Tumor,0.2777142857142857
+l1,20,stomach,Kidney Clear Cell Carcinoma,0.06514285714285714
+l1,20,stomach,Liver Hepatocellular Carcinoma,0.060571428571428575
+l1,20,stomach,Sarcoma,0.046857142857142854
+l1,20,thyroid,Thyroid Carcinoma,0.8788530465949821
+l1,20,thyroid,Glioblastoma Multiforme,0.06738351254480286
+l1,20,thyroid,Kidney Clear Cell Carcinoma,0.04516129032258064
+l1,20,thyroid,Uveal Melanoma,0.002867383512544803
+l1,20,thyroid,Pheochromocytoma & Paraganglioma,0.002867383512544803
+l1,20,uterus,Kidney Clear Cell Carcinoma,0.46923076923076923
+l1,20,uterus,Sarcoma,0.3282051282051282
+l1,20,uterus,Glioblastoma Multiforme,0.06666666666666667
+l1,20,uterus,Stomach Adenocarcinoma,0.04871794871794872
+l1,20,uterus,Kidney Papillary Cell Carcinoma,0.02564102564102564
+l1,50,bladder,Bladder Urothelial Carcinoma,0.5777777777777777
+l1,50,bladder,Kidney Clear Cell Carcinoma,0.2
+l1,50,bladder,Stomach Adenocarcinoma,0.15555555555555556
+l1,50,bladder,Esophageal Carcinoma,0.06666666666666667
+l1,50,breast,Breast Invasive Carcinoma,0.5430167597765363
+l1,50,breast,Kidney Clear Cell Carcinoma,0.19888268156424582
+l1,50,breast,Glioblastoma Multiforme,0.11284916201117319
+l1,50,breast,Ovarian Serous Cystadenocarcinoma,0.08044692737430167
+l1,50,breast,Sarcoma,0.030167597765363128
+l1,50,colon,Stomach Adenocarcinoma,0.45584415584415583
+l1,50,colon,Rectum Adenocarcinoma,0.24025974025974026
+l1,50,colon,Kidney Clear Cell Carcinoma,0.12597402597402596
+l1,50,colon,Glioblastoma Multiforme,0.09480519480519481
+l1,50,colon,Sarcoma,0.045454545454545456
+l1,50,esophagus,Glioblastoma Multiforme,0.23938931297709923
+l1,50,esophagus,Lung Squamous Cell Carcinoma,0.1966412213740458
+l1,50,esophagus,Stomach Adenocarcinoma,0.16213740458015266
+l1,50,esophagus,Esophageal Carcinoma,0.13618320610687024
+l1,50,esophagus,Mesothelioma,0.09312977099236641
+l1,50,kidney,Kidney Clear Cell Carcinoma,0.8571428571428571
+l1,50,kidney,Ovarian Serous Cystadenocarcinoma,0.1
+l1,50,kidney,Kidney Papillary Cell Carcinoma,0.03571428571428571
+l1,50,kidney,Liver Hepatocellular Carcinoma,0.007142857142857143
+l1,50,liver,Liver Hepatocellular Carcinoma,0.94
+l1,50,liver,Kidney Clear Cell Carcinoma,0.05818181818181818
+l1,50,liver,Cholangiocarcinoma,0.0018181818181818182
+l1,50,lung,Lung Squamous Cell Carcinoma,0.47152777777777777
+l1,50,lung,Mesothelioma,0.32569444444444445
+l1,50,lung,Kidney Clear Cell Carcinoma,0.09305555555555556
+l1,50,lung,Stomach Adenocarcinoma,0.06805555555555555
+l1,50,lung,Esophageal Carcinoma,0.027777777777777776
+l1,50,prostate,Prostate Adenocarcinoma,0.72
+l1,50,prostate,Stomach Adenocarcinoma,0.138
+l1,50,prostate,Glioblastoma Multiforme,0.034
+l1,50,prostate,Kidney Clear Cell Carcinoma,0.034
+l1,50,prostate,Esophageal Carcinoma,0.03
+l1,50,stomach,Stomach Adenocarcinoma,0.8365714285714285
+l1,50,stomach,Glioblastoma Multiforme,0.044571428571428574
+l1,50,stomach,Kidney Clear Cell Carcinoma,0.044571428571428574
+l1,50,stomach,Pancreatic Adenocarcinoma,0.021714285714285714
+l1,50,stomach,Ovarian Serous Cystadenocarcinoma,0.019428571428571427
+l1,50,thyroid,Thyroid Carcinoma,0.8172043010752689
+l1,50,thyroid,Ovarian Serous Cystadenocarcinoma,0.16415770609318997
+l1,50,thyroid,Glioblastoma Multiforme,0.012186379928315413
+l1,50,thyroid,Stomach Adenocarcinoma,0.0035842293906810036
+l1,50,thyroid,Kidney Clear Cell Carcinoma,0.002150537634408602
+l1,50,uterus,Kidney Clear Cell Carcinoma,0.5564102564102564
+l1,50,uterus,Ovarian Serous Cystadenocarcinoma,0.24102564102564103
+l1,50,uterus,Glioblastoma Multiforme,0.11282051282051282
+l1,50,uterus,Sarcoma,0.028205128205128206
+l1,50,uterus,Stomach Adenocarcinoma,0.02564102564102564
+l1,100,bladder,Bladder Urothelial Carcinoma,0.5111111111111111
+l1,100,bladder,Kidney Clear Cell Carcinoma,0.24444444444444444
+l1,100,bladder,Sarcoma,0.08888888888888889
+l1,100,bladder,Esophageal Carcinoma,0.06666666666666667
+l1,100,bladder,Stomach Adenocarcinoma,0.044444444444444446
+l1,100,breast,Breast Invasive Carcinoma,0.587709497206704
+l1,100,breast,Kidney Clear Cell Carcinoma,0.264804469273743
+l1,100,breast,Glioblastoma Multiforme,0.09050279329608939
+l1,100,breast,Sarcoma,0.04357541899441341
+l1,100,breast,Esophageal Carcinoma,0.00782122905027933
+l1,100,colon,Stomach Adenocarcinoma,0.34805194805194806
+l1,100,colon,Glioblastoma Multiforme,0.2597402597402597
+l1,100,colon,Rectum Adenocarcinoma,0.17402597402597403
+l1,100,colon,Sarcoma,0.11103896103896103
+l1,100,colon,Colon Adenocarcinoma,0.05649350649350649
+l1,100,esophagus,Glioblastoma Multiforme,0.39206106870229007
+l1,100,esophagus,Lung Squamous Cell Carcinoma,0.30442748091603056
+l1,100,esophagus,Esophageal Carcinoma,0.09404580152671756
+l1,100,esophagus,Sarcoma,0.0916030534351145
+l1,100,esophagus,Mesothelioma,0.04305343511450382
+l1,100,kidney,Kidney Clear Cell Carcinoma,0.9642857142857143
+l1,100,kidney,Ovarian Serous Cystadenocarcinoma,0.02857142857142857
+l1,100,kidney,Diffuse Large B-Cell Lymphoma,0.007142857142857143
+l1,100,liver,Liver Hepatocellular Carcinoma,0.9709090909090909
+l1,100,liver,Kidney Clear Cell Carcinoma,0.025454545454545455
+l1,100,liver,Cholangiocarcinoma,0.0036363636363636364
+l1,100,lung,Lung Squamous Cell Carcinoma,0.8118055555555556
+l1,100,lung,Mesothelioma,0.12777777777777777
+l1,100,lung,Kidney Clear Cell Carcinoma,0.03125
+l1,100,lung,Esophageal Carcinoma,0.02361111111111111
+l1,100,lung,Ovarian Serous Cystadenocarcinoma,0.002777777777777778
+l1,100,prostate,Prostate Adenocarcinoma,0.814
+l1,100,prostate,Kidney Clear Cell Carcinoma,0.068
+l1,100,prostate,Glioblastoma Multiforme,0.054
+l1,100,prostate,Esophageal Carcinoma,0.03
+l1,100,prostate,Bladder Urothelial Carcinoma,0.012
+l1,100,stomach,Stomach Adenocarcinoma,0.7382857142857143
+l1,100,stomach,Glioblastoma Multiforme,0.15314285714285714
+l1,100,stomach,Sarcoma,0.05942857142857143
+l1,100,stomach,Pancreatic Adenocarcinoma,0.019428571428571427
+l1,100,stomach,Kidney Clear Cell Carcinoma,0.012571428571428572
+l1,100,thyroid,Thyroid Carcinoma,0.9863799283154122
+l1,100,thyroid,Ovarian Serous Cystadenocarcinoma,0.0064516129032258064
+l1,100,thyroid,Glioblastoma Multiforme,0.002867383512544803
+l1,100,thyroid,Stomach Adenocarcinoma,0.002867383512544803
+l1,100,thyroid,Kidney Clear Cell Carcinoma,0.0007168458781362007
+l1,100,uterus,Kidney Clear Cell Carcinoma,0.38974358974358975
+l1,100,uterus,Sarcoma,0.3230769230769231
+l1,100,uterus,Glioblastoma Multiforme,0.21794871794871795
+l1,100,uterus,Ovarian Serous Cystadenocarcinoma,0.028205128205128206
+l1,100,uterus,Uterine Corpus Endometrioid Carcinoma,0.02564102564102564

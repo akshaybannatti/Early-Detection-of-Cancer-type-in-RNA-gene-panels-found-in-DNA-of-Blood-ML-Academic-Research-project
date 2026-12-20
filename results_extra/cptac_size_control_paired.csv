@@ -1,0 +1,9 @@
+contrast,selection,model,estimate,ci_low,ci_high,primary
+P1: cptac acc k=2000 minus k=50 (tcga scaling),variance,linear_svm,0.1135,0.096,0.1334,True
+P2: self-scaling gain at k=50 minus gain at k=2000,variance,linear_svm,0.0692,0.0524,0.0867,True
+P1: cptac acc k=2000 minus k=50 (tcga scaling),variance,logreg_l1,0.0985,0.0804,0.1178,False
+P2: self-scaling gain at k=50 minus gain at k=2000,variance,logreg_l1,0.0505,0.033,0.0692,False
+P1: cptac acc k=2000 minus k=50 (tcga scaling),anova,linear_svm,0.4875,0.4607,0.5143,False
+P2: self-scaling gain at k=50 minus gain at k=2000,anova,linear_svm,0.1939,0.164,0.2213,False
+P1: cptac acc k=2000 minus k=50 (tcga scaling),anova,logreg_l1,0.3529,0.3292,0.3803,False
+P2: self-scaling gain at k=50 minus gain at k=2000,anova,logreg_l1,0.0623,0.0343,0.0898,False

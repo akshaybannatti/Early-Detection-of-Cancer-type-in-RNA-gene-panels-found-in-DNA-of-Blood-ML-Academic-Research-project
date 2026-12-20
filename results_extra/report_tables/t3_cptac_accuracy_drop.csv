@@ -1,0 +1,17 @@
+selection,model,k,tcga_cv_acc,cptac_acc,drop
+anova,linear_svm,50,0.8768,0.3703,0.5065
+anova,linear_svm,100,0.9279,0.5761,0.3518
+anova,linear_svm,2000,0.9634,0.8579,0.1056
+anova,logreg_l1,50,0.8736,0.3965,0.4771
+anova,logreg_l1,100,0.9236,0.5623,0.3613
+anova,logreg_l1,2000,0.9658,0.7494,0.2164
+l1,linear_svm,50,0.9577,0.6322,0.3255
+l1,linear_svm,100,0.9579,0.6353,0.3226
+l1,logreg_l1,50,0.9541,0.6615,0.2926
+l1,logreg_l1,100,0.956,0.6284,0.3275
+variance,linear_svm,50,0.9213,0.8086,0.1127
+variance,linear_svm,100,0.9396,0.8685,0.0711
+variance,linear_svm,2000,0.9632,0.9221,0.0411
+variance,logreg_l1,50,0.9185,0.7961,0.1224
+variance,logreg_l1,100,0.9398,0.8766,0.0632
+variance,logreg_l1,2000,0.966,0.8946,0.0713

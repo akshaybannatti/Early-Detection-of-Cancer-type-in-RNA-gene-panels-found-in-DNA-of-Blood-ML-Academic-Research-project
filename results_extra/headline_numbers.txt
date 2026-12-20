@@ -1,0 +1,157 @@
+1. TCGA nested CV (frozen sweep)
+   sources: panel_sweep_predictions.csv, baseline_top2000_predictions.csv, baselines_top2000_per_fold.csv, baseline_top2000_per_class.csv, pair_panels_min_size.csv
+   top-2000 variance-gene linear SVM, pooled outer-test accuracy (C=0.1 refit): 0.9619
+   same baseline, mean of the five fold accuracies by model (C tuned per fold):
+                           model  accuracy
+        linear_svm_top2000_genes    0.9619
+                        majority    0.0948
+     random_forest_top2000_genes    0.9339
+   pooled accuracy by selector/model at k=50 and 100:
+     selector         model   k    acc    n  errors  share_of_top2000
+        anova    linear_svm  50 0.8868 8301     940            0.9219
+        anova    linear_svm 100 0.9163 8301     695            0.9525
+        anova     logreg_l1  50 0.8875 8301     934            0.9226
+        anova     logreg_l1 100 0.9156 8301     701            0.9518
+        anova random_forest  50 0.8831 8301     970            0.9181
+        anova random_forest 100 0.9036 8301     800            0.9394
+           l1    linear_svm  50 0.9463 8301     446            0.9837
+           l1    linear_svm 100 0.9563 8301     363            0.9941
+           l1     logreg_l1  50 0.9484 8301     428            0.9860
+           l1     logreg_l1 100 0.9570 8301     357            0.9949
+           l1 random_forest  50 0.9424 8301     478            0.9797
+           l1 random_forest 100 0.9464 8301     445            0.9838
+   COAD/READ below uses selector='l1', model='logreg_l1'
+   k=50: READ n=89, called COAD 0.730, recall 0.247; COAD n=287, called READ 0.059; pair errors 82 of 428 (0.192 of errors, 0.045 of samples)
+   k=100: READ n=89, called COAD 0.596, recall 0.393; COAD n=287, called READ 0.063; pair errors 71 of 357 (0.199 of errors, 0.045 of samples)
+   top-2000 baseline, per class:
+      cls   n  recall  precision
+     COAD 287  0.9094     0.8312
+     READ  89  0.4944     0.5867
+   COAD vs READ pair-specific panels:
+          pair selector      model  smallest_k  acc_at_k2  acc_at_largest_k
+     COAD-READ    anova linear_svm         NaN        NaN            0.7495
+     COAD-READ    anova  logreg_l1         NaN        NaN            0.7076
+     COAD-READ       l1 linear_svm         NaN        NaN            0.7343
+     COAD-READ       l1  logreg_l1         NaN        NaN            0.7021
+
+2. CPTAC-3 external cohort, no adaptation
+   source: cptac_eval_summary.csv
+      cohort selector   k  accuracy  macro_recall
+       cptac    anova  50    0.3965        0.3457
+       cptac    anova 100    0.5623        0.5238
+       cptac       l1  50    0.6615        0.6460
+       cptac       l1 100    0.6284        0.6495
+     tcga_cv    anova  50    0.8736        0.8667
+     tcga_cv    anova 100    0.9236        0.9188
+     tcga_cv       l1  50    0.9541        0.9505
+     tcga_cv       l1 100    0.9560        0.9511
+   source: cptac_size_control.csv
+     selection      model    k scaling  cptac_acc  cptac_macro  tcga_cv_acc  tcga_cv_macro   drop
+         anova linear_svm   50    tcga     0.3703       0.3204       0.8768         0.8735 0.5065
+         anova linear_svm  100    tcga     0.5761       0.5411       0.9279         0.9241 0.3518
+         anova linear_svm 2000    tcga     0.8579       0.8455       0.9634         0.9580 0.1056
+         anova  logreg_l1   50    tcga     0.3965       0.3457       0.8736         0.8667 0.4771
+         anova  logreg_l1  100    tcga     0.5623       0.5238       0.9236         0.9188 0.3613
+         anova  logreg_l1 2000    tcga     0.7494       0.6849       0.9658         0.9602 0.2164
+            l1 linear_svm   50    tcga     0.6322       0.6279       0.9577         0.9549 0.3255
+            l1 linear_svm  100    tcga     0.6353       0.6637       0.9579         0.9558 0.3226
+            l1  logreg_l1   50    tcga     0.6615       0.6460       0.9541         0.9505 0.2926
+            l1  logreg_l1  100    tcga     0.6284       0.6495       0.9560         0.9511 0.3275
+      variance linear_svm   50    tcga     0.8086       0.7718       0.9213         0.9041 0.1127
+      variance linear_svm  100    tcga     0.8685       0.8426       0.9396         0.9334 0.0711
+      variance linear_svm 2000    tcga     0.9221       0.9243       0.9632         0.9578 0.0411
+      variance  logreg_l1   50    tcga     0.7961       0.7544       0.9185         0.9040 0.1224
+      variance  logreg_l1  100    tcga     0.8766       0.8522       0.9398         0.9313 0.0632
+      variance  logreg_l1 2000    tcga     0.8946       0.8829       0.9660         0.9606 0.0713
+   source: cptac_robust_summary.csv
+     harmonization  selection   k  accuracy  ci_lo  ci_hi  macro_recall  share_thym_sarc
+              rank      anova  50    0.3965 0.3722 0.4202        0.3457           0.0131
+              rank      anova 100    0.5623 0.5387 0.5854        0.5238           0.0069
+              rank         l1  50    0.6615 0.6371 0.6852        0.6460           0.1752
+              rank         l1 100    0.6284 0.6047 0.6521        0.6495           0.1272
+              rank anova_ss25  50    0.3965 0.3722 0.4202        0.3457           0.0131
+              rank anova_ss25 100    0.5293 0.5069 0.5536        0.5005           0.0100
+              rank    l1_ss25  50    0.7425 0.7226 0.7637        0.7433           0.0848
+              rank    l1_ss25 100    0.7282 0.7076 0.7500        0.7416           0.1209
+              rank anova_ss50  50    0.4414 0.4171 0.4645        0.3964           0.0118
+              rank anova_ss50 100    0.5387 0.5137 0.5617        0.4899           0.0087
+              rank    l1_ss50  50    0.7544 0.7344 0.7743        0.6906           0.0362
+              rank    l1_ss50 100    0.8354 0.8167 0.8529        0.7965           0.0387
+
+3. Recovery on the same held-out CPTAC patients   source: cptac_adapt_summary.csv (mean of repeats)
+   panels: ['rank/l1:100', 'rank/l1:50', 'rank/l1_ss25:100']
+   strategies: ['domainstd_pooled_w10', 'pooled_w1', 'pooled_w10', 'target_only', 'tcga11', 'tcga11_selfscale', 'tcga29']
+              panel             strategy  n_per_class  accuracy_mean  accuracy_sd  n_test
+        rank/l1:100 domainstd_pooled_w10           20         0.9617       0.0093     642
+        rank/l1:100            pooled_w1           20         0.9558       0.0045     642
+        rank/l1:100           pooled_w10           20         0.9614       0.0080     642
+        rank/l1:100          target_only           20         0.9595       0.0085     642
+        rank/l1:100               tcga11            0         0.8847       0.0065     642
+        rank/l1:100     tcga11_selfscale            0         0.9274       0.0067     642
+        rank/l1:100               tcga29            0         0.6265       0.0127     642
+         rank/l1:50 domainstd_pooled_w10           20         0.9586       0.0041     642
+         rank/l1:50            pooled_w1           20         0.9530       0.0061     642
+         rank/l1:50           pooled_w10           20         0.9592       0.0043     642
+         rank/l1:50          target_only           20         0.9514       0.0147     642
+         rank/l1:50               tcga11            0         0.8330       0.0127     642
+         rank/l1:50     tcga11_selfscale            0         0.9221       0.0090     642
+         rank/l1:50               tcga29            0         0.6564       0.0172     642
+   rank/l1_ss25:100 domainstd_pooled_w10           20         0.9592       0.0049     642
+   rank/l1_ss25:100            pooled_w1           20         0.9542       0.0052     642
+   rank/l1_ss25:100           pooled_w10           20         0.9632       0.0052     642
+   rank/l1_ss25:100          target_only           20         0.9592       0.0064     642
+   rank/l1_ss25:100               tcga11            0         0.8829       0.0076     642
+   rank/l1_ss25:100     tcga11_selfscale            0         0.9227       0.0042     642
+   rank/l1_ss25:100               tcga29            0         0.7324       0.0104     642
+
+4. Panel size versus gene selection   source: cptac_size_control_paired.csv
+   2 declared-primary row(s) of 8:
+                                             contrast selection      model  estimate  ci_low  ci_high  primary
+       P1: cptac acc k=2000 minus k=50 (tcga scaling)  variance linear_svm    0.1135  0.0960   0.1334     True
+   P2: self-scaling gain at k=50 minus gain at k=2000  variance linear_svm    0.0692  0.0524   0.0867     True
+
+5. Gene-set replication contrasts   source: cptac_replication_genes_contrasts.csv
+   1 declared-primary row(s) of 40:
+     measure   k             contrast  estimate  ci_low  ci_high  primary
+   profile_r 100 anova minus variance    0.0062 -0.0031   0.0127     True
+
+6. Selection control contrasts   source: cptac_selection_control_contrasts.csv
+   1 declared-primary row(s) of 24:
+        measure   k             contrast  cptac  control_mean  control_sd  control_min  control_max  share_control_below_cptac  primary
+   log_sd_ratio 100 anova minus variance 0.1917       -0.0049      0.0194      -0.0301       0.0344                     1.0000     True
+
+7. Moderated selector contrasts   source: cptac_moderated_selector_paired.csv
+   1 declared-primary row(s) of 48:
+       model   k          contrast  cptac_diff  ci_low  ci_high  tcga_cv_diff  primary
+   logreg_l1 100 mod50 minus anova     -0.0312 -0.0486  -0.0137        0.0057     True
+
+8. Harmonization contrasts   source: cptac_robust_paired.csv
+   no primary flag; first 25 of 30 rows (rank harmonization only):
+   harmonization   k         comparison    diff   ci_lo   ci_hi
+            rank  20         l1 - anova  0.0898  0.0555  0.1228
+            rank  20 anova_ss25 - anova  0.0000  0.0000  0.0000
+            rank  20 anova_ss50 - anova  0.0000 -0.0069  0.0075
+            rank  20       l1_ss25 - l1  0.0904  0.0711  0.1104
+            rank  20       l1_ss50 - l1 -0.0879 -0.1128 -0.0605
+            rank  50         l1 - anova  0.2650  0.2356  0.2943
+            rank  50 anova_ss25 - anova  0.0000  0.0000  0.0000
+            rank  50 anova_ss50 - anova  0.0449  0.0312  0.0574
+            rank  50       l1_ss25 - l1  0.0810  0.0605  0.1022
+            rank  50       l1_ss50 - l1  0.0929  0.0679  0.1185
+            rank 100         l1 - anova  0.0661  0.0380  0.0941
+            rank 100 anova_ss25 - anova -0.0330 -0.0474 -0.0175
+            rank 100 anova_ss50 - anova -0.0237 -0.0405 -0.0081
+            rank 100       l1_ss25 - l1  0.0998  0.0792  0.1234
+            rank 100       l1_ss50 - l1  0.2070  0.1814  0.2332
+            rank 200         l1 - anova -0.1247 -0.1496 -0.0985
+            rank 200 anova_ss25 - anova -0.1415 -0.1602 -0.1240
+            rank 200 anova_ss50 - anova -0.1010 -0.1191 -0.0829
+            rank 200       l1_ss25 - l1  0.1347  0.1135  0.1596
+            rank 200       l1_ss50 - l1  0.1714  0.1453  0.1989
+            rank 500         l1 - anova -0.0037 -0.0231  0.0156
+            rank 500 anova_ss25 - anova -0.0711 -0.0873 -0.0555
+            rank 500 anova_ss50 - anova -0.1777 -0.1964 -0.1584
+            rank 500       l1_ss25 - l1 -0.0062 -0.0218  0.0094
+            rank 500       l1_ss50 - l1  0.0642  0.0467  0.0817
+
+

@@ -1,0 +1,6 @@
+pair,selector,model,smallest_k,acc_at_k2,acc_at_largest_k
+COAD-READ,l1,logreg_l1,,,0.7021
+ESCA-STAD,l1,logreg_l1,,,0.8744
+KIRC-KIRP,l1,logreg_l1,,,0.9472
+LUAD-LUSC,l1,logreg_l1,,,0.9477
+UCS-UCEC,l1,logreg_l1,,,0.9515

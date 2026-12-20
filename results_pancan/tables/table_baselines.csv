@@ -1,0 +1,4 @@
+model,accuracy,sd,macro_f1
+linear_svm_top2000_genes,0.9619,0.0048,0.9442
+majority,0.0948,0.0003,0.006
+random_forest_top2000_genes,0.9339,0.0057,0.8931

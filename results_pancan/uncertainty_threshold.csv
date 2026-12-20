@@ -1,0 +1,9 @@
+selector,k,model,target,coverage,acc_on_kept,errors,errors_kept
+anova,20,logreg_l1,0.99,0.0953,0.9886,2033,9
+anova,20,random_forest,0.99,0.3627,0.9884,1713,35
+anova,50,logreg_l1,0.99,0.3556,0.9898,934,30
+anova,50,random_forest,0.99,0.5573,0.989,970,51
+l1,20,logreg_l1,0.99,0.4764,0.9894,852,42
+l1,20,random_forest,0.99,0.6286,0.9916,751,44
+l1,50,logreg_l1,0.99,0.7506,0.9909,428,57
+l1,50,random_forest,0.99,0.7721,0.9902,478,63

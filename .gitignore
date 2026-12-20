@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/compare_results.py
+!/run_all.sh
+!/run_extra.sh
+!/run_seeds.sh
+!/project_walkthrough.ipynb
+!/src/
+!/results_pancan/
+!/results_extra/
+**/__pycache__/
+.DS_Store

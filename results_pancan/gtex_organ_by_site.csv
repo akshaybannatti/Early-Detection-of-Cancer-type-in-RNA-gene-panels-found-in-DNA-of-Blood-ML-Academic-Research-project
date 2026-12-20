@@ -1,0 +1,85 @@
+selector,k,organ,site,n,organ_acc
+anova,20,bladder,Bladder,9,0.08888888888888889
+anova,20,breast,Breast - Mammary Tissue,179,0.19888268156424585
+anova,20,colon,Colon - Sigmoid,141,0.0
+anova,20,colon,Colon - Transverse,167,0.009580838323353293
+anova,20,esophagus,Esophagus - Gastroesophageal Junction,137,0.0072992700729927005
+anova,20,esophagus,Esophagus - Mucosa,273,0.1794871794871795
+anova,20,esophagus,Esophagus - Muscularis,245,0.0
+anova,20,kidney,Kidney - Cortex,28,0.9285714285714286
+anova,20,liver,Liver,110,0.9836363636363636
+anova,20,lung,Lung,288,0.7965277777777778
+anova,20,prostate,Prostate,100,0.542
+anova,20,stomach,Stomach,175,0.064
+anova,20,thyroid,Thyroid,279,0.5362007168458782
+anova,20,uterus,Uterus,78,0.015384615384615384
+anova,50,bladder,Bladder,9,0.6666666666666666
+anova,50,breast,Breast - Mammary Tissue,179,0.3932960893854749
+anova,50,colon,Colon - Sigmoid,141,0.06666666666666665
+anova,50,colon,Colon - Transverse,167,0.5245508982035928
+anova,50,esophagus,Esophagus - Gastroesophageal Junction,137,0.0
+anova,50,esophagus,Esophagus - Mucosa,273,0.08791208791208792
+anova,50,esophagus,Esophagus - Muscularis,245,0.0008163265306122449
+anova,50,kidney,Kidney - Cortex,28,0.9142857142857144
+anova,50,liver,Liver,110,0.990909090909091
+anova,50,lung,Lung,288,0.9159722222222223
+anova,50,prostate,Prostate,100,0.834
+anova,50,stomach,Stomach,175,0.08
+anova,50,thyroid,Thyroid,279,0.989247311827957
+anova,50,uterus,Uterus,78,0.017948717948717947
+anova,100,bladder,Bladder,9,0.1111111111111111
+anova,100,breast,Breast - Mammary Tissue,179,0.6692737430167598
+anova,100,colon,Colon - Sigmoid,141,0.03404255319148936
+anova,100,colon,Colon - Transverse,167,0.1748502994011976
+anova,100,esophagus,Esophagus - Gastroesophageal Junction,137,0.01897810218978102
+anova,100,esophagus,Esophagus - Mucosa,273,0.3758241758241758
+anova,100,esophagus,Esophagus - Muscularis,245,0.004897959183673469
+anova,100,kidney,Kidney - Cortex,28,0.9
+anova,100,liver,Liver,110,0.9436363636363636
+anova,100,lung,Lung,288,0.24722222222222218
+anova,100,prostate,Prostate,100,0.626
+anova,100,stomach,Stomach,175,0.5062857142857142
+anova,100,thyroid,Thyroid,279,0.9541218637992831
+anova,100,uterus,Uterus,78,0.02564102564102564
+l1,20,bladder,Bladder,9,0.5333333333333334
+l1,20,breast,Breast - Mammary Tissue,179,0.5508379888268156
+l1,20,colon,Colon - Sigmoid,141,0.07375886524822696
+l1,20,colon,Colon - Transverse,167,0.3999999999999999
+l1,20,esophagus,Esophagus - Gastroesophageal Junction,137,0.005839416058394161
+l1,20,esophagus,Esophagus - Mucosa,273,0.0967032967032967
+l1,20,esophagus,Esophagus - Muscularis,245,0.00979591836734694
+l1,20,kidney,Kidney - Cortex,28,0.9500000000000001
+l1,20,liver,Liver,110,0.8400000000000001
+l1,20,lung,Lung,288,0.8458333333333332
+l1,20,prostate,Prostate,100,0.428
+l1,20,stomach,Stomach,175,0.448
+l1,20,thyroid,Thyroid,279,0.8788530465949821
+l1,20,uterus,Uterus,78,0.01282051282051282
+l1,50,bladder,Bladder,9,0.5777777777777778
+l1,50,breast,Breast - Mammary Tissue,179,0.5430167597765363
+l1,50,colon,Colon - Sigmoid,141,0.0723404255319149
+l1,50,colon,Colon - Transverse,167,0.38323353293413176
+l1,50,esophagus,Esophagus - Gastroesophageal Junction,137,0.011678832116788322
+l1,50,esophagus,Esophagus - Mucosa,273,0.304029304029304
+l1,50,esophagus,Esophagus - Muscularis,245,0.018775510204081632
+l1,50,kidney,Kidney - Cortex,28,0.8928571428571429
+l1,50,liver,Liver,110,0.9399999999999998
+l1,50,lung,Lung,288,0.4722222222222222
+l1,50,prostate,Prostate,100,0.7199999999999999
+l1,50,stomach,Stomach,175,0.8365714285714284
+l1,50,thyroid,Thyroid,279,0.8172043010752689
+l1,50,uterus,Uterus,78,0.023076923076923078
+l1,100,bladder,Bladder,9,0.5111111111111111
+l1,100,breast,Breast - Mammary Tissue,179,0.5877094972067038
+l1,100,colon,Colon - Sigmoid,141,0.08368794326241136
+l1,100,colon,Colon - Transverse,167,0.3544910179640719
+l1,100,esophagus,Esophagus - Gastroesophageal Junction,137,0.011678832116788322
+l1,100,esophagus,Esophagus - Mucosa,273,0.2
+l1,100,esophagus,Esophagus - Muscularis,245,0.022040816326530613
+l1,100,kidney,Kidney - Cortex,28,0.9642857142857143
+l1,100,liver,Liver,110,0.9709090909090908
+l1,100,lung,Lung,288,0.8118055555555556
+l1,100,prostate,Prostate,100,0.8140000000000001
+l1,100,stomach,Stomach,175,0.7382857142857144
+l1,100,thyroid,Thyroid,279,0.9863799283154123
+l1,100,uterus,Uterus,78,0.02820512820512821

@@ -1,0 +1,13 @@
+selector,k,method,model,mean,std
+anova,50,single,linear_svm,0.8864,0.008
+anova,50,single,logreg_l1,0.8875,0.0122
+anova,50,single,random_forest,0.8831,0.0075
+anova,50,stability,linear_svm,0.8865,0.0082
+anova,50,stability,logreg_l1,0.887,0.0118
+anova,50,stability,random_forest,0.8834,0.0115
+l1,50,single,linear_svm,0.9463,0.0078
+l1,50,single,logreg_l1,0.9484,0.0097
+l1,50,single,random_forest,0.9424,0.0045
+l1,50,stability,linear_svm,0.9487,0.0078
+l1,50,stability,logreg_l1,0.9492,0.0102
+l1,50,stability,random_forest,0.9434,0.0047

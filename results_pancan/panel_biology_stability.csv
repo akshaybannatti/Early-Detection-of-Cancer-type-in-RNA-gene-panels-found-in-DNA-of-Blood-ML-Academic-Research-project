@@ -1,0 +1,3 @@
+selector,k,in_all_5_folds,in_ge3_folds,in_any_fold,final_panel_overlap_with_other
+anova,50,47,49,54,3
+l1,50,26,46,83,3

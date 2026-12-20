@@ -1,0 +1,5 @@
+selector,k,method,across_fold_gene_jaccard,across_fold_group_jaccard
+anova,50,single,0.938,0.935
+anova,50,stability,0.924,0.892
+l1,50,single,0.558,0.557
+l1,50,stability,0.603,0.608

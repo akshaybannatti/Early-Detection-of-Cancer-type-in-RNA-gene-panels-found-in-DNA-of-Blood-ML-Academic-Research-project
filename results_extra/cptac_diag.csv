@@ -1,0 +1,16 @@
+variant,accuracy,macro_recall,share_thym_sarc
+panel_l1_k20_tcga_scaled,0.4408,0.4343,0.1247
+panel_l1_k20_self_scaled,0.7244,0.7013,0.0599
+panel_l1_k50_tcga_scaled,0.6615,0.646,0.1752
+panel_l1_k50_self_scaled,0.8479,0.8454,0.02
+panel_l1_k100_tcga_scaled,0.6284,0.6495,0.1272
+panel_l1_k100_self_scaled,0.8167,0.8231,0.0125
+panel_anova_k20_tcga_scaled,0.351,0.3125,0.0106
+panel_anova_k20_self_scaled,0.4383,0.4248,0.0181
+panel_anova_k50_tcga_scaled,0.3965,0.3457,0.0131
+panel_anova_k50_self_scaled,0.5549,0.5489,0.0137
+panel_anova_k100_tcga_scaled,0.5623,0.5238,0.0069
+panel_anova_k100_self_scaled,0.7375,0.734,0.0118
+large2000_svm_tcga_scaled,0.9221,0.9243,0.0056
+large2000_svm_self_scaled,0.9065,0.9074,0.0062
+large2000_svm_TCGA_CV (no-shift baseline),0.9632,0.9578,
